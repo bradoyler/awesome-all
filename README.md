@@ -33,6 +33,7 @@ Please take a quick gander at the [contribution guidelines](https://github.com/b
 - [Lists](https://github.com/jnv/lists)
 - [Machine Learning](https://github.com/josephmisiti/awesome-machine-learning)
 - [MariaDB](https://github.com/Vettabase/awesome-mariadb)
+- [Awesome Meccha Chameleon Hide Spots](https://github.com/zlc000190/awesome-meccha-chameleon-hide-spots) - Community-curated hiding spots, map references, and camouflage notes for the paint-based hide-and-seek game Meccha Chameleon.
 - [Node.js](https://github.com/vndmtrx/awesome-nodejs)
 - [PHP](https://github.com/ziadoz/awesome-php)
 - [Python](https://github.com/vinta/awesome-python)
