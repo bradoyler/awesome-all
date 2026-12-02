@@ -21,6 +21,7 @@ Please take a quick gander at the [contribution guidelines](https://github.com/b
 - [D](https://github.com/zhaopuming/awesome-d)
 - [Dojo Toolkit](https://github.com/petk/awesome-dojo)
 - [Elixir](https://github.com/h4cc/awesome-elixir)
+- [Embodied AI](https://github.com/fendouai/awesome-embodied-ai) - Curated robotics software, datasets, benchmarks, and hardware.
 - [Frontend Dev](https://github.com/dypsilon/frontend-dev-bookmarks)
 - [Go](https://github.com/avelino/awesome-go)
 - [Hadoop](https://github.com/youngwookim/awesome-hadoop)
